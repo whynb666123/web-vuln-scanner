@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtualenv
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Report outputs
+test_report.html
+*.html.bak
+
+# OS
+.DS_Store
+Thumbs.db
